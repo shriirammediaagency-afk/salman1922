@@ -1,106 +1,238 @@
 <!DOCTYPE html>
 <html lang="en">
 <head>
-  <!-- Basic -->
   <meta charset="UTF-8" />
-  <meta name="viewport" content="width=device-width, initial-scale=1" />
-  <title>Master the Market – Beginner's Guide</title>
-  <meta name="description" content="100% free stock market education. Learn chart reading, technical analysis, and risk management. No buy/sell tips. For learning purpose only.">
-  <link rel="canonical" href="https://example.com/">
-
-  <!-- Performance -->
-  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-  <link rel="preconnect" href="https://fonts.googleapis.com">
-  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@500;700&display=swap" rel="stylesheet">
-
-  <!-- Favicons (optional) -->
-  <link rel="icon" href="data:image/svg+xml,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 100 100'><text y='.9em' font-size='90'>📊</text></svg>">
-
-  <!-- Open Graph -->
-  <meta property="og:title" content="Master the Market – Beginner's Guide">
-  <meta property="og:description" content="Learn charts & risk management. No buy/sell tips. 100% educational.">
-  <meta property="og:type" content="website">
-  <meta property="og:url" content="https://example.com/">
-  <meta property="og:image" content="https://images.unsplash.com/photo-1454165804606-c3d57bc86b40?q=80&w=1600&auto=format&fit=crop">
-
-  <!-- Minimal CSS (inline for speed) -->
-  <style>
-    :root{
-      --bg1:#0c0c1d;
-      --bg2:#1a1a2b;
-      --brand: #00f0ff;
-      --brand-2:#00f0ff;
-      --text:#ffffff;
-      --muted:#b5b5c3;
-    }
-    *{box-sizing:border-box}
-    html,body{margin:0;padding:0}
-    body{
-      font-family: 'Inter', system-ui, -apple-system, Segoe UI, Roboto, Arial, sans-serif;
-      color:var(--text);
-      background:
-        linear-gradient(135deg, rgba(0,0,0,.45), rgba(0,0,0,.45)),
-        url('https://images.unsplash.com/photo-1454165804606-c3d57bc86b40?q=80&w=1600&auto=format&fit=crop') no-repeat center/cover fixed;
-      -webkit-font-smoothing:antialiased; -moz-osx-font-smoothing:grayscale;
-      min-height:100vh;
-    }
-    .container{
-      max-width:520px; margin:0 auto; padding:24px 18px; text-align:center; min-height:100vh; display:flex; flex-direction:column; justify-content:center;
-      backdrop-filter: saturate(130%);
-    }
-    .badge{display:inline-block; font-size:.78rem; padding:6px 10px; border:1px solid #2a2a3a; border-radius:999px; color:#d6eaff; background:rgba(0,240,255,.08); margin-bottom:14px}
-    h1{font-size:1.9rem; line-height:1.2; margin:6px 0 10px; background:linear-gradient(90deg,var(--brand-2),var(--brand)); -webkit-background-clip:text; background-clip:text; color:transparent;}
-    .sub{font-size:1rem; color:var(--muted); margin:0 auto 16px; max-width:36ch}
-    .pill{
-      display:inline-flex; align-items:center; gap:8px; padding:8px 12px; border-radius:999px; background:rgba(0,255,153,.07); border:1px dashed rgba(0,255,153,.35); color:#d8ffe9; font-size:.9rem; margin:6px 0 18px;
-    }
-    ul.bullets{list-style:none; padding:0; margin:0 0 18px}
-    ul.bullets li{margin:8px 0; color:#e9eef9}
-    .cta{
-      display:inline-block; text-decoration:none; background:var(--brand); color:#041b14; padding:14px 18px; font-weight:700; border-radius:12px; box-shadow:0 0 0 0 rgba(0,255,153,.6); transform:translateZ(0);
-      transition:transform .15s ease;
-      animation:pulse 1.6s infinite;
-    }
-    .cta:active{transform:scale(.98)}
-    @keyframes pulse{
-      0%{box-shadow:0 0 0 0 rgba(0,255,153,.55)}
-      70%{box-shadow:0 0 0 20px rgba(0,255,153,0)}
-      100%{box-shadow:0 0 0 0 rgba(0,255,153,0)}
-    }
-    .fineprint{font-size:.86rem; color:var(--muted); margin:18px auto 0; max-width:44ch}
-    .disclaimer{font-size:.78rem; color:#9aa4b2; margin:18px auto 0; max-width:50ch}
-    .safe{display:flex; align-items:center; justify-content:center; gap:8px; margin-top:14px; color:#a1ffd6; font-size:.9rem}
-    .shield{width:18px; height:18px; display:inline-block; border-radius:4px; background:linear-gradient(135deg,#0df,#0f9)}
-    footer{opacity:.8; margin-top:22px; font-size:.78rem; color:#9aa4b2}
-  </style>
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>SALMAN MEMON ( HALAL WORK ) - Official Telegram Channel</title>
+  <!-- Load Google Font: Inter -->
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800&display=swap" rel="stylesheet" />
+  <!-- Load Tailwind CSS -->
+  <script src="https://cdn.tailwindcss.com"></script>
+  <script>
+    tailwind.config = {
+      theme: {
+        extend: {
+          fontFamily: {
+            sans: ['Inter', '-apple-system', 'BlinkMacSystemFont', 'Segoe UI', 'Roboto', 'sans-serif'],
+          },
+          boxShadow: {
+            'card': '0 10px 30px -5px rgba(15, 23, 42, 0.06), 0 4px 12px -2px rgba(15, 23, 42, 0.03)',
+            'cta': '0 8px 20px rgba(37, 99, 235, 0.35)',
+            'avatar': '0 0 0 3px #ffffff, 0 0 0 6px #2563eb, 0 6px 16px rgba(37, 99, 235, 0.25)',
+          },
+          keyframes: {
+            pulseDot: {
+              '0%, 100%': { opacity: '1', transform: 'scale(1)' },
+              '50%': { opacity: '0.55', transform: 'scale(0.92)' },
+            },
+            subtleFloat: {
+              '0%, 100%': { transform: 'translateY(0)' },
+              '50%': { transform: 'translateY(-1px)' },
+            }
+          },
+          animation: {
+            'pulse-dot': 'pulseDot 2s cubic-bezier(0.4, 0, 0.6, 1) infinite',
+            'subtle-float': 'subtleFloat 2.5s ease-in-out infinite',
+          }
+        }
+      }
+    };
+  </script>
 </head>
-<body>
-  <main class="container">
-    <span class="badge">100% Educational • Policy Safe</span>
-    <h1>Master the Market – Beginner's Guide</h1>
-    <p class="sub">Master the basics with beginner-friendly lessons</p>
+<body class="min-h-screen bg-[#f4f6f9] font-sans antialiased text-[#0f172a] flex flex-col items-center justify-center py-4 px-3 sm:py-8">
 
-    <div class="pill">🚫 No Buy/Sell Tips • ✅ For Learning Purpose Only</div>
+  <!-- Main Single-Column Card Container -->
+  <main class="w-full max-w-[440px] bg-white rounded-[20px] shadow-card px-[20px] py-[24px] mx-auto">
 
-    <ul class="bullets" aria-label="What you'll learn">
-      <li>• Chart basics & risk rules (no return promises)</li>
-      <li>• How to read trends without speculation</li>
-      <li>• Market discipline & common mistakes</li>
-    </ul>
+    <!-- 1. Top Live Indicator Badge -->
+    <div class="flex justify-center">
+      <div class="inline-flex items-center gap-2 bg-[#e8f8ee] text-[#16a34a] rounded-full px-[16px] py-[6px] text-[13px] font-semibold leading-none">
+        <span class="w-[8px] h-[8px] rounded-full bg-[#22c55e] inline-block animate-pulse-dot" aria-hidden="true"></span>
+        <span id="live-counter-text">5,947 Traders Online Now</span>
+      </div>
+    </div>
 
-    <!-- CTA goes to a page-specific bridge -->
-    <a class="cta" href="bridge-lp77.html" rel="nofollow">Start Learning</a>
+    <!-- 2. Profile Avatar -->
+    <div class="flex justify-center mt-[20px]">
+      <div class="w-[110px] h-[110px] rounded-full p-[3px] bg-gradient-to-b from-[#3b82f6] to-[#2563eb] shadow-[0_4px_14px_rgba(37,99,235,0.28)]">
+        <div class="w-full h-full rounded-full bg-white p-[2.5px] overflow-hidden">
+          <img
+            id="profile-img"
+            src="salmaan.jpeg"
+            alt="Salman Memon"
+            onerror="this.onerror=null; this.src='https://placehold.co/220x220/3f2a26/ffffff?text=SM';"
+            class="w-full h-full object-cover object-top rounded-full"
+          />
+        </div>
+      </div>
+    </div>
 
-    <div class="safe"><span class="shield" aria-hidden="true"></span> Ad Policy Friendly Content</div>
+    <!-- 3. Title, Sub-heading & Trophy Tagline -->
+    <header class="text-center">
+      <h1 class="mt-[14px] text-[22px] font-extrabold uppercase tracking-tight text-[#0f172a] leading-[1.2]">
+        SALMAN MEMON
+      </h1>
+      <p class="mt-[4px] text-[15px] font-bold uppercase text-[#1e293b] leading-[1.3]">
+        ( HALAL WORK )
+      </p>
+      <p class="mt-[10px] text-[14px] font-semibold text-[#2563eb] flex items-center justify-center gap-1.5 leading-[1.3]">
+        <span aria-hidden="true">🏆</span>
+        <span>India's No.1 Stock Market Channel</span>
+      </p>
+    </header>
 
-    <p class="fineprint">We focus on concepts & frameworks suitable for beginners.</p>
-    <p class="disclaimer"><em>This website is for educational purposes only. We do not provide investment, trading, or financial advice.</em></p>
+    <!-- 4. Star Rating -->
+    <div class="mt-[10px] text-center" aria-label="Rated 4.9 out of 5 based on 2340 reviews">
+      <div class="text-[16px] text-[#f59e0b] tracking-[2px] leading-none" aria-hidden="true">
+        ★★★★★
+      </div>
+      <p class="mt-[5px] text-[13px] font-medium text-[#64748b] leading-[1.3]">
+        4.9/5 (2340 Reviews)
+      </p>
+    </div>
 
-    <footer>© <span id="y"></span> Market Basics Learning Hub</footer>
+    <!-- 5. Primary CTA Button 1 -->
+    <div class="mt-[18px]">
+      <a
+        href="https://t.me/+gzaPKFlmsp85NzI1"
+        target="_blank"
+        rel="noopener noreferrer"
+        data-telegram-link
+        class="w-full flex items-center justify-center gap-2 rounded-[14px] bg-gradient-to-b from-[#2563eb] to-[#1d4ed8] hover:from-[#1d4ed8] hover:to-[#1e40af] active:scale-[0.99] text-white text-[17px] font-bold py-[16px] px-[20px] shadow-cta transition-all duration-200 text-center"
+      >
+        <span>Join Free Telegram Channel</span>
+        <span aria-hidden="true" class="font-bold">→</span>
+      </a>
+    </div>
+
+    <!-- 6. Three Stats Cards Row -->
+    <section aria-label="Channel Statistics" class="mt-[20px] grid grid-cols-3 gap-[10px]">
+      <!-- Stat Card 1 -->
+      <div class="bg-[#f8fafc] border border-[#e2e8f0] rounded-[14px] py-[14px] px-[8px] text-center">
+        <div class="text-[20px] font-extrabold text-[#2563eb] leading-[1.2]">50K+</div>
+        <div class="mt-[3px] text-[12px] font-medium text-[#64748b] leading-[1.2]">Members</div>
+      </div>
+
+      <!-- Stat Card 2 -->
+      <div class="bg-[#f8fafc] border border-[#e2e8f0] rounded-[14px] py-[14px] px-[8px] text-center">
+        <div class="text-[20px] font-extrabold text-[#2563eb] leading-[1.2]">5+</div>
+        <div class="mt-[3px] text-[12px] font-medium text-[#64748b] leading-[1.2]">Years</div>
+      </div>
+
+      <!-- Stat Card 3 -->
+      <div class="bg-[#f8fafc] border border-[#e2e8f0] rounded-[14px] py-[14px] px-[8px] text-center">
+        <div class="text-[20px] font-extrabold text-[#2563eb] leading-[1.2]">95%</div>
+        <div class="mt-[3px] text-[12px] font-medium text-[#64748b] leading-[1.2]">Accuracy</div>
+      </div>
+    </section>
+
+    <!-- 7. Promo Headline & Limited Access Banner -->
+    <section aria-label="Daily Calls Offer" class="mt-[22px] text-center">
+      <h2 class="text-[18px] font-extrabold text-[#0f172a] leading-[1.25]">
+        Get <span class="text-[#2563eb]">FREE</span> Daily Calls
+      </h2>
+      <p class="mt-[4px] text-[13px] font-bold text-[#1e293b] leading-[1.3]">
+        for NIFTY, BANKNIFTY &amp; SENSEX
+      </p>
+      <p class="mt-[6px] text-[12.5px] font-normal text-[#64748b] leading-[1.4]">
+        Join thousands of traders getting daily market analysis
+      </p>
+
+      <!-- Dashed Amber Callout Box -->
+      <div class="mt-[16px] bg-[#fff7ed] border-[1.5px] border-dashed border-[#fdba74] rounded-[12px] py-[12px] px-[16px] text-center">
+        <p class="text-[13.5px] font-bold text-[#c2410c] flex items-center justify-center gap-1.5 leading-[1.3]">
+          <span aria-hidden="true">🔥</span>
+          <span>Limited FREE Access Available</span>
+        </p>
+      </div>
+    </section>
+
+    <!-- 8. Three Feature Cards Stack -->
+    <section aria-label="Channel Features" class="mt-[18px] flex flex-col gap-[12px]">
+      <!-- Feature Card 1: Daily Nifty & BankNifty Levels -->
+      <div class="bg-[#f8fafc] border border-[#e2e8f0] rounded-[14px] py-[12px] px-[16px] flex items-center gap-[14px]">
+        <div class="w-[38px] h-[38px] shrink-0 rounded-[10px] bg-[#eff6ff] flex items-center justify-center text-[#2563eb]">
+          <!-- Chart Trend Line SVG -->
+          <svg class="w-[20px] h-[20px]" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+            <path d="M3 3v16a2 2 0 0 0 2 2h16" />
+            <path d="m7 14 4-4 3 3 5-5" />
+          </svg>
+        </div>
+        <span class="text-[14.5px] font-semibold text-[#1e293b] leading-[1.35]">
+          Daily Nifty &amp; BankNifty Levels
+        </span>
+      </div>
+
+      <!-- Feature Card 2: Educational Market Analysis -->
+      <div class="bg-[#f8fafc] border border-[#e2e8f0] rounded-[14px] py-[12px] px-[16px] flex items-center gap-[14px]">
+        <div class="w-[38px] h-[38px] shrink-0 rounded-[10px] bg-[#eff6ff] flex items-center justify-center text-[#2563eb]">
+          <!-- Graduation Cap SVG -->
+          <svg class="w-[21px] h-[21px]" viewBox="0 0 24 24" fill="currentColor" aria-hidden="true">
+            <path d="M12 3L1 9l4 2.18v6L12 21l7-3.82v-6l2-1.09V17h2V9L12 3zm6.82 6L12 12.72 5.18 9 12 5.28 18.82 9zM17 15.99l-5 2.73-5-2.73v-3.72L12 15l5-2.73v3.72z"/>
+          </svg>
+        </div>
+        <span class="text-[14.5px] font-semibold text-[#1e293b] leading-[1.35]">
+          Educational Market Analysis
+        </span>
+      </div>
+
+      <!-- Feature Card 3: 50,000+ Subscribers Community -->
+      <div class="bg-[#f8fafc] border border-[#e2e8f0] rounded-[14px] py-[12px] px-[16px] flex items-center gap-[14px]">
+        <div class="w-[38px] h-[38px] shrink-0 rounded-[10px] bg-[#eff6ff] flex items-center justify-center text-[#2563eb]">
+          <!-- Users Group SVG -->
+          <svg class="w-[21px] h-[21px]" viewBox="0 0 24 24" fill="currentColor" aria-hidden="true">
+            <path d="M16 11c1.66 0 2.99-1.34 2.99-3S17.66 5 16 5c-1.66 0-3 1.34-3 3s1.34 3 3 3zm-8 0c1.66 0 2.99-1.34 2.99-3S9.66 5 8 5C6.34 5 5 6.34 5 8s1.34 3 3 3zm0 2c-2.33 0-7 1.17-7 3.5V19h14v-2.5c0-2.33-4.67-3.5-7-3.5zm8 0c-.29 0-.62.02-.97.05 1.16.84 1.97 1.97 1.97 3.45V19h6v-2.5c0-2.33-4.67-3.5-7-3.5z"/>
+          </svg>
+        </div>
+        <span class="text-[14.5px] font-semibold text-[#1e293b] leading-[1.35]">
+          50,000+ Subscribers Community
+        </span>
+      </div>
+    </section>
+
+    <!-- 9. Bottom Primary CTA Button 2 -->
+    <div class="mt-[18px]">
+      <a
+        href="https://t.me/+gzaPKFlmsp85NzI1"
+        target="_blank"
+        rel="noopener noreferrer"
+        data-telegram-link
+        class="w-full flex items-center justify-center gap-2 rounded-[14px] bg-gradient-to-b from-[#2563eb] to-[#1d4ed8] hover:from-[#1d4ed8] hover:to-[#1e40af] active:scale-[0.99] text-white text-[17px] font-bold py-[16px] px-[20px] shadow-cta transition-all duration-200 text-center"
+      >
+        <span>Join Free Telegram Channel</span>
+        <span aria-hidden="true" class="font-bold">→</span>
+      </a>
+    </div>
+
+    <!-- 10. Footer Disclaimer -->
+    <footer class="mt-[16px] text-center">
+      <p class="text-[11px] leading-[1.5] text-[#64748b]">
+        <strong class="font-bold text-[#64748b]">Disclaimer:</strong> This channel is for educational purposes only. Trading involves market risk. Please consult your financial advisor before making investment decisions.
+      </p>
+    </footer>
+
   </main>
 
   <script>
-    document.getElementById('y').textContent = new Date().getFullYear();
+    // Single place to update your Telegram channel URL across all CTA buttons
+    const TELEGRAM_CHANNEL_URL = "https://t.me/+gzaPKFlmsp85NzI1";
+    // Paste your profile photo URL here (or directly in <img id="profile-img" src="..."> above)
+    const PROFILE_IMAGE_URL = "YOUR_IMAGE_URL_HERE";
+
+    document.addEventListener("DOMContentLoaded", () => {
+      // Apply profile image URL if updated in JS constant
+      const profileImg = document.getElementById("profile-img");
+      if (profileImg && PROFILE_IMAGE_URL && PROFILE_IMAGE_URL !== "YOUR_IMAGE_URL_HERE") {
+        profileImg.src = PROFILE_IMAGE_URL;
+      }
+
+      // Sync all Telegram CTA links
+      document.querySelectorAll("[data-telegram-link]").forEach((btn) => {
+        btn.href = TELEGRAM_CHANNEL_URL;
+      });
+    });
   </script>
 </body>
 </html>

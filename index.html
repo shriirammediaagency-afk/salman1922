@@ -18,74 +18,136 @@
             sans: ['Inter', '-apple-system', 'BlinkMacSystemFont', 'Segoe UI', 'Roboto', 'sans-serif'],
           },
           boxShadow: {
-            'card': '0 10px 30px -5px rgba(15, 23, 42, 0.06), 0 4px 12px -2px rgba(15, 23, 42, 0.03)',
-            'cta': '0 8px 20px rgba(37, 99, 235, 0.35)',
-            'avatar': '0 0 0 3px #ffffff, 0 0 0 6px #2563eb, 0 6px 16px rgba(37, 99, 235, 0.25)',
+            'card': '0 20px 50px -12px rgba(15, 23, 42, 0.10), 0 8px 24px -6px rgba(37, 99, 235, 0.06)',
+            'cta': '0 10px 25px -4px rgba(37, 99, 235, 0.45), 0 4px 10px -2px rgba(37, 99, 235, 0.25)',
+            'cta-hover': '0 14px 30px -4px rgba(37, 99, 235, 0.60), 0 6px 14px -2px rgba(37, 99, 235, 0.35)',
+            'avatar': '0 0 0 3px #ffffff, 0 0 0 6px #2563eb, 0 10px 25px rgba(37, 99, 235, 0.35)',
           },
           keyframes: {
             pulseDot: {
               '0%, 100%': { opacity: '1', transform: 'scale(1)' },
-              '50%': { opacity: '0.55', transform: 'scale(0.92)' },
+              '50%': { opacity: '0.45', transform: 'scale(0.85)' },
+            },
+            pingRing: {
+              '0%': { transform: 'scale(0.95)', opacity: '0.75' },
+              '70%, 100%': { transform: 'scale(2.1)', opacity: '0' },
             },
             subtleFloat: {
               '0%, 100%': { transform: 'translateY(0)' },
-              '50%': { transform: 'translateY(-1px)' },
+              '50%': { transform: 'translateY(-3px)' },
+            },
+            shimmer: {
+              '0%': { transform: 'translateX(-120%) skewX(-18deg)' },
+              '60%, 100%': { transform: 'translateX(260%) skewX(-18deg)' },
+            },
+            fadeSlideUp: {
+              '0%': { opacity: '0', transform: 'translateY(14px)' },
+              '100%': { opacity: '1', transform: 'translateY(0)' },
+            },
+            borderGlow: {
+              '0%, 100%': { boxShadow: '0 0 0 0 rgba(251, 146, 60, 0.25)' },
+              '50%': { boxShadow: '0 0 0 6px rgba(251, 146, 60, 0)' },
             }
           },
           animation: {
-            'pulse-dot': 'pulseDot 2s cubic-bezier(0.4, 0, 0.6, 1) infinite',
-            'subtle-float': 'subtleFloat 2.5s ease-in-out infinite',
+            'pulse-dot': 'pulseDot 1.8s cubic-bezier(0.4, 0, 0.6, 1) infinite',
+            'ping-ring': 'pingRing 1.8s cubic-bezier(0, 0, 0.2, 1) infinite',
+            'subtle-float': 'subtleFloat 3s ease-in-out infinite',
+            'shimmer': 'shimmer 3.2s infinite ease-in-out',
+            'card-enter': 'fadeSlideUp 0.55s cubic-bezier(0.16, 1, 0.3, 1) both',
+            'border-glow': 'borderGlow 2.4s infinite ease-in-out',
           }
         }
       }
     };
   </script>
+  <!-- Meta Pixel Code -->
+<script>
+!function(f,b,e,v,n,t,s)
+{if(f.fbq)return;n=f.fbq=function(){n.callMethod?
+n.callMethod.apply(n,arguments):n.queue.push(arguments)};
+if(!f._fbq)f._fbq=n;n.push=n;n.loaded=!0;n.version='2.0';
+n.queue=[];t=b.createElement(e);t.async=!0;
+t.src=v;s=b.getElementsByTagName(e)[0];
+s.parentNode.insertBefore(t,s)}(window, document,'script',
+'https://connect.facebook.net/en_US/fbevents.js');
+fbq('init', '2306798549879316');
+fbq('track', 'PageView');
+</script>
+<noscript><img height="1" width="1" style="display:none"
+src="https://www.facebook.com/tr?id=2306798549879316&ev=PageView&noscript=1"
+/></noscript>
+<!-- End Meta Pixel Code -->
+  <style>
+    body {
+      background-color: #eef2f8;
+      background-image:
+        radial-gradient(at 15% 10%, rgba(59, 130, 246, 0.14) 0px, transparent 50%),
+        radial-gradient(at 85% 90%, rgba(37, 99, 235, 0.12) 0px, transparent 50%),
+        radial-gradient(at 50% 50%, rgba(255, 255, 255, 0.8) 0px, transparent 80%);
+    }
+    .gradient-title {
+      background: linear-gradient(135deg, #0f172a 0%, #1e3a8a 60%, #2563eb 100%);
+      -webkit-background-clip: text;
+      -webkit-text-fill-color: transparent;
+    }
+  </style>
 </head>
-<body class="min-h-screen bg-[#f4f6f9] font-sans antialiased text-[#0f172a] flex flex-col items-center justify-center py-4 px-3 sm:py-8">
+<body class="min-h-screen font-sans antialiased text-[#0f172a] flex flex-col items-center justify-center py-4 px-3 sm:py-8">
 
   <!-- Main Single-Column Card Container -->
-  <main class="w-full max-w-[440px] bg-white rounded-[20px] shadow-card px-[20px] py-[24px] mx-auto">
+  <main class="relative w-full max-w-[440px] bg-white/95 backdrop-blur-md border border-white/80 rounded-[24px] shadow-card px-[20px] py-[24px] mx-auto animate-card-enter overflow-hidden">
+
+    <!-- Subtle Top Accent Strip -->
+    <div class="absolute top-0 left-0 right-0 h-[4px] bg-gradient-to-r from-[#3b82f6] via-[#2563eb] to-[#1d4ed8]" aria-hidden="true"></div>
 
     <!-- 1. Top Live Indicator Badge -->
     <div class="flex justify-center">
-      <div class="inline-flex items-center gap-2 bg-[#e8f8ee] text-[#16a34a] rounded-full px-[16px] py-[6px] text-[13px] font-semibold leading-none">
-        <span class="w-[8px] h-[8px] rounded-full bg-[#22c55e] inline-block animate-pulse-dot" aria-hidden="true"></span>
+      <div class="inline-flex items-center gap-2 bg-gradient-to-r from-[#e8f8ee] to-[#dcfce7] border border-[#bbf7d0] text-[#15803d] rounded-full px-[16px] py-[6px] text-[13px] font-semibold leading-none shadow-sm">
+        <span class="relative flex h-[8px] w-[8px]" aria-hidden="true">
+          <span class="animate-ping-ring absolute inline-flex h-full w-full rounded-full bg-[#22c55e] opacity-75"></span>
+          <span class="relative inline-flex rounded-full h-[8px] w-[8px] bg-[#16a34a] animate-pulse-dot"></span>
+        </span>
         <span id="live-counter-text">5,947 Traders Online Now</span>
       </div>
     </div>
 
     <!-- 2. Profile Avatar -->
     <div class="flex justify-center mt-[20px]">
-      <div class="w-[110px] h-[110px] rounded-full p-[3px] bg-gradient-to-b from-[#3b82f6] to-[#2563eb] shadow-[0_4px_14px_rgba(37,99,235,0.28)]">
-        <div class="w-full h-full rounded-full bg-white p-[2.5px] overflow-hidden">
-          <img
-            id="profile-img"
-            src="salmaan.jpeg"
-            alt="Salman Memon"
-            onerror="this.onerror=null; this.src='https://placehold.co/220x220/3f2a26/ffffff?text=SM';"
-            class="w-full h-full object-cover object-top rounded-full"
-          />
+      <div class="relative group animate-subtle-float">
+        <div class="w-[114px] h-[114px] rounded-full p-[3.5px] bg-gradient-to-tr from-[#1d4ed8] via-[#3b82f6] to-[#60a5fa] shadow-[0_8px_24px_rgba(37,99,235,0.32)] transition-transform duration-300 group-hover:scale-[1.03]">
+          <div class="w-full h-full rounded-full bg-white p-[3px] overflow-hidden">
+            <img
+              id="profile-img"
+              src="salmaan.jpeg"
+              alt="Salman Memon"
+              onerror="this.onerror=null; this.src='https://placehold.co/220x220/3f2a26/ffffff?text=SM';"
+              class="w-full h-full object-cover object-top rounded-full transition-transform duration-500 group-hover:scale-105"
+            />
+          </div>
         </div>
       </div>
     </div>
 
     <!-- 3. Title, Sub-heading & Trophy Tagline -->
     <header class="text-center">
-      <h1 class="mt-[14px] text-[22px] font-extrabold uppercase tracking-tight text-[#0f172a] leading-[1.2]">
+      <h1 class="mt-[14px] text-[22px] font-extrabold uppercase tracking-tight gradient-title leading-[1.2]">
         SALMAN MEMON
       </h1>
-      <p class="mt-[4px] text-[15px] font-bold uppercase text-[#1e293b] leading-[1.3]">
+      <p class="mt-[4px] text-[15px] font-bold uppercase text-[#1e293b] tracking-wide leading-[1.3]">
         ( HALAL WORK )
       </p>
-      <p class="mt-[10px] text-[14px] font-semibold text-[#2563eb] flex items-center justify-center gap-1.5 leading-[1.3]">
-        <span aria-hidden="true">🏆</span>
-        <span>India's No.1 Stock Market Channel</span>
-      </p>
+      <div class="mt-[10px] inline-flex items-center justify-center gap-1.5 bg-[#eff6ff] border border-[#dbeafe] rounded-full px-3.5 py-1">
+        <span aria-hidden="true" class="text-[14px]">🏆</span>
+        <p class="text-[13.5px] font-semibold text-[#2563eb] leading-[1.3]">
+          India's No.1 Stock Market Channel
+        </p>
+      </div>
     </header>
 
     <!-- 4. Star Rating -->
     <div class="mt-[10px] text-center" aria-label="Rated 4.9 out of 5 based on 2340 reviews">
-      <div class="text-[16px] text-[#f59e0b] tracking-[2px] leading-none" aria-hidden="true">
+      <div class="text-[17px] text-[#f59e0b] tracking-[3px] leading-none drop-shadow-[0_1px_2px_rgba(245,158,11,0.3)]" aria-hidden="true">
         ★★★★★
       </div>
       <p class="mt-[5px] text-[13px] font-medium text-[#64748b] leading-[1.3]">
@@ -100,29 +162,30 @@
         target="_blank"
         rel="noopener noreferrer"
         data-telegram-link
-        class="w-full flex items-center justify-center gap-2 rounded-[14px] bg-gradient-to-b from-[#2563eb] to-[#1d4ed8] hover:from-[#1d4ed8] hover:to-[#1e40af] active:scale-[0.99] text-white text-[17px] font-bold py-[16px] px-[20px] shadow-cta transition-all duration-200 text-center"
+        class="group relative overflow-hidden w-full flex items-center justify-center gap-2 rounded-[14px] bg-gradient-to-r from-[#2563eb] via-[#1d4ed8] to-[#1e40af] hover:from-[#1d4ed8] hover:to-[#1e3a8a] hover:-translate-y-[2px] active:translate-y-0 active:scale-[0.985] text-white text-[17px] font-bold py-[16px] px-[20px] shadow-cta hover:shadow-cta-hover transition-all duration-200 text-center"
       >
-        <span>Join Free Telegram Channel</span>
-        <span aria-hidden="true" class="font-bold">→</span>
+        <span class="pointer-events-none absolute inset-y-0 left-0 w-1/3 bg-gradient-to-r from-transparent via-white/25 to-transparent animate-shimmer" aria-hidden="true"></span>
+        <span class="relative z-10">Join Free Telegram Channel</span>
+        <span aria-hidden="true" class="relative z-10 font-bold transition-transform duration-200 group-hover:translate-x-1">→</span>
       </a>
     </div>
 
     <!-- 6. Three Stats Cards Row -->
     <section aria-label="Channel Statistics" class="mt-[20px] grid grid-cols-3 gap-[10px]">
       <!-- Stat Card 1 -->
-      <div class="bg-[#f8fafc] border border-[#e2e8f0] rounded-[14px] py-[14px] px-[8px] text-center">
+      <div class="bg-gradient-to-b from-[#ffffff] to-[#f8fafc] border border-[#e2e8f0] hover:border-[#93c5fd] hover:-translate-y-[2px] hover:shadow-md rounded-[14px] py-[14px] px-[8px] text-center transition-all duration-200">
         <div class="text-[20px] font-extrabold text-[#2563eb] leading-[1.2]">50K+</div>
         <div class="mt-[3px] text-[12px] font-medium text-[#64748b] leading-[1.2]">Members</div>
       </div>
 
       <!-- Stat Card 2 -->
-      <div class="bg-[#f8fafc] border border-[#e2e8f0] rounded-[14px] py-[14px] px-[8px] text-center">
+      <div class="bg-gradient-to-b from-[#ffffff] to-[#f8fafc] border border-[#e2e8f0] hover:border-[#93c5fd] hover:-translate-y-[2px] hover:shadow-md rounded-[14px] py-[14px] px-[8px] text-center transition-all duration-200">
         <div class="text-[20px] font-extrabold text-[#2563eb] leading-[1.2]">5+</div>
         <div class="mt-[3px] text-[12px] font-medium text-[#64748b] leading-[1.2]">Years</div>
       </div>
 
       <!-- Stat Card 3 -->
-      <div class="bg-[#f8fafc] border border-[#e2e8f0] rounded-[14px] py-[14px] px-[8px] text-center">
+      <div class="bg-gradient-to-b from-[#ffffff] to-[#f8fafc] border border-[#e2e8f0] hover:border-[#93c5fd] hover:-translate-y-[2px] hover:shadow-md rounded-[14px] py-[14px] px-[8px] text-center transition-all duration-200">
         <div class="text-[20px] font-extrabold text-[#2563eb] leading-[1.2]">95%</div>
         <div class="mt-[3px] text-[12px] font-medium text-[#64748b] leading-[1.2]">Accuracy</div>
       </div>
@@ -131,9 +194,9 @@
     <!-- 7. Promo Headline & Limited Access Banner -->
     <section aria-label="Daily Calls Offer" class="mt-[22px] text-center">
       <h2 class="text-[18px] font-extrabold text-[#0f172a] leading-[1.25]">
-        Get <span class="text-[#2563eb]">FREE</span> Daily Calls
+        Get <span class="text-[#2563eb] underline decoration-[#93c5fd] decoration-2 underline-offset-4">FREE</span> Daily Calls
       </h2>
-      <p class="mt-[4px] text-[13px] font-bold text-[#1e293b] leading-[1.3]">
+      <p class="mt-[6px] text-[13px] font-bold text-[#1e293b] leading-[1.3]">
         for NIFTY, BANKNIFTY &amp; SENSEX
       </p>
       <p class="mt-[6px] text-[12.5px] font-normal text-[#64748b] leading-[1.4]">
@@ -141,7 +204,7 @@
       </p>
 
       <!-- Dashed Amber Callout Box -->
-      <div class="mt-[16px] bg-[#fff7ed] border-[1.5px] border-dashed border-[#fdba74] rounded-[12px] py-[12px] px-[16px] text-center">
+      <div class="mt-[16px] bg-gradient-to-r from-[#fff7ed] via-[#ffedd5]/70 to-[#fff7ed] border-[1.5px] border-dashed border-[#fb923c] rounded-[12px] py-[12px] px-[16px] text-center animate-border-glow">
         <p class="text-[13.5px] font-bold text-[#c2410c] flex items-center justify-center gap-1.5 leading-[1.3]">
           <span aria-hidden="true">🔥</span>
           <span>Limited FREE Access Available</span>
@@ -152,8 +215,8 @@
     <!-- 8. Three Feature Cards Stack -->
     <section aria-label="Channel Features" class="mt-[18px] flex flex-col gap-[12px]">
       <!-- Feature Card 1: Daily Nifty & BankNifty Levels -->
-      <div class="bg-[#f8fafc] border border-[#e2e8f0] rounded-[14px] py-[12px] px-[16px] flex items-center gap-[14px]">
-        <div class="w-[38px] h-[38px] shrink-0 rounded-[10px] bg-[#eff6ff] flex items-center justify-center text-[#2563eb]">
+      <div class="group bg-[#f8fafc] hover:bg-white border border-[#e2e8f0] hover:border-[#93c5fd] hover:shadow-[0_6px_16px_-4px_rgba(37,99,235,0.12)] hover:translate-x-[3px] rounded-[14px] py-[12px] px-[16px] flex items-center gap-[14px] transition-all duration-200">
+        <div class="w-[40px] h-[40px] shrink-0 rounded-[11px] bg-gradient-to-br from-[#eff6ff] to-[#dbeafe] group-hover:from-[#2563eb] group-hover:to-[#1d4ed8] flex items-center justify-center text-[#2563eb] group-hover:text-white shadow-xs transition-all duration-200">
           <!-- Chart Trend Line SVG -->
           <svg class="w-[20px] h-[20px]" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
             <path d="M3 3v16a2 2 0 0 0 2 2h16" />
@@ -166,8 +229,8 @@
       </div>
 
       <!-- Feature Card 2: Educational Market Analysis -->
-      <div class="bg-[#f8fafc] border border-[#e2e8f0] rounded-[14px] py-[12px] px-[16px] flex items-center gap-[14px]">
-        <div class="w-[38px] h-[38px] shrink-0 rounded-[10px] bg-[#eff6ff] flex items-center justify-center text-[#2563eb]">
+      <div class="group bg-[#f8fafc] hover:bg-white border border-[#e2e8f0] hover:border-[#93c5fd] hover:shadow-[0_6px_16px_-4px_rgba(37,99,235,0.12)] hover:translate-x-[3px] rounded-[14px] py-[12px] px-[16px] flex items-center gap-[14px] transition-all duration-200">
+        <div class="w-[40px] h-[40px] shrink-0 rounded-[11px] bg-gradient-to-br from-[#eff6ff] to-[#dbeafe] group-hover:from-[#2563eb] group-hover:to-[#1d4ed8] flex items-center justify-center text-[#2563eb] group-hover:text-white shadow-xs transition-all duration-200">
           <!-- Graduation Cap SVG -->
           <svg class="w-[21px] h-[21px]" viewBox="0 0 24 24" fill="currentColor" aria-hidden="true">
             <path d="M12 3L1 9l4 2.18v6L12 21l7-3.82v-6l2-1.09V17h2V9L12 3zm6.82 6L12 12.72 5.18 9 12 5.28 18.82 9zM17 15.99l-5 2.73-5-2.73v-3.72L12 15l5-2.73v3.72z"/>
@@ -179,8 +242,8 @@
       </div>
 
       <!-- Feature Card 3: 50,000+ Subscribers Community -->
-      <div class="bg-[#f8fafc] border border-[#e2e8f0] rounded-[14px] py-[12px] px-[16px] flex items-center gap-[14px]">
-        <div class="w-[38px] h-[38px] shrink-0 rounded-[10px] bg-[#eff6ff] flex items-center justify-center text-[#2563eb]">
+      <div class="group bg-[#f8fafc] hover:bg-white border border-[#e2e8f0] hover:border-[#93c5fd] hover:shadow-[0_6px_16px_-4px_rgba(37,99,235,0.12)] hover:translate-x-[3px] rounded-[14px] py-[12px] px-[16px] flex items-center gap-[14px] transition-all duration-200">
+        <div class="w-[40px] h-[40px] shrink-0 rounded-[11px] bg-gradient-to-br from-[#eff6ff] to-[#dbeafe] group-hover:from-[#2563eb] group-hover:to-[#1d4ed8] flex items-center justify-center text-[#2563eb] group-hover:text-white shadow-xs transition-all duration-200">
           <!-- Users Group SVG -->
           <svg class="w-[21px] h-[21px]" viewBox="0 0 24 24" fill="currentColor" aria-hidden="true">
             <path d="M16 11c1.66 0 2.99-1.34 2.99-3S17.66 5 16 5c-1.66 0-3 1.34-3 3s1.34 3 3 3zm-8 0c1.66 0 2.99-1.34 2.99-3S9.66 5 8 5C6.34 5 5 6.34 5 8s1.34 3 3 3zm0 2c-2.33 0-7 1.17-7 3.5V19h14v-2.5c0-2.33-4.67-3.5-7-3.5zm8 0c-.29 0-.62.02-.97.05 1.16.84 1.97 1.97 1.97 3.45V19h6v-2.5c0-2.33-4.67-3.5-7-3.5z"/>
@@ -199,15 +262,16 @@
         target="_blank"
         rel="noopener noreferrer"
         data-telegram-link
-        class="w-full flex items-center justify-center gap-2 rounded-[14px] bg-gradient-to-b from-[#2563eb] to-[#1d4ed8] hover:from-[#1d4ed8] hover:to-[#1e40af] active:scale-[0.99] text-white text-[17px] font-bold py-[16px] px-[20px] shadow-cta transition-all duration-200 text-center"
+        class="group relative overflow-hidden w-full flex items-center justify-center gap-2 rounded-[14px] bg-gradient-to-r from-[#2563eb] via-[#1d4ed8] to-[#1e40af] hover:from-[#1d4ed8] hover:to-[#1e3a8a] hover:-translate-y-[2px] active:translate-y-0 active:scale-[0.985] text-white text-[17px] font-bold py-[16px] px-[20px] shadow-cta hover:shadow-cta-hover transition-all duration-200 text-center"
       >
-        <span>Join Free Telegram Channel</span>
-        <span aria-hidden="true" class="font-bold">→</span>
+        <span class="pointer-events-none absolute inset-y-0 left-0 w-1/3 bg-gradient-to-r from-transparent via-white/25 to-transparent animate-shimmer" aria-hidden="true"></span>
+        <span class="relative z-10">Join Free Telegram Channel</span>
+        <span aria-hidden="true" class="relative z-10 font-bold transition-transform duration-200 group-hover:translate-x-1">→</span>
       </a>
     </div>
 
     <!-- 10. Footer Disclaimer -->
-    <footer class="mt-[16px] text-center">
+    <footer class="mt-[16px] pt-[12px] border-t border-[#f1f5f9] text-center">
       <p class="text-[11px] leading-[1.5] text-[#64748b]">
         <strong class="font-bold text-[#64748b]">Disclaimer:</strong> This channel is for educational purposes only. Trading involves market risk. Please consult your financial advisor before making investment decisions.
       </p>
